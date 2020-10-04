@@ -1,0 +1,1 @@
+The mqtt-control-map is a configurable webapp, that visualizes mqtt controllable devices on a map.
