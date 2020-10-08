@@ -1,3 +1,4 @@
-This gives a detailed overview about the config format and its helper functions.
+- [Home](https://github.com/uwap/mqtt-control-map/wiki/)
 
-- [Icons](/Icons)
+Config API
+- [Icons](https://github.com/uwap/mqtt-control-map/wiki/Icons)
